@@ -8,8 +8,9 @@
 <!--        03/11/2019 SJ 0.0.3 Added BidTypes AVP, REB and EFC -->
 <!--        03/19/2025 SJ 0.0.4 RTC+B Changes:        -->
 <!--                            Added BidType: AOO -->
+<!--        10/26/2026 SJ 0.0.5 NPRR1188: Added BidType EBC (EnergyBidCurve).  REB is deprecated -->
 <!--                                                                                                                                            -->
-<xs:schema xmlns="http://www.ercot.com/schema/2007-06/nodal/ews" xmlns:xs="http://www.w3.org/2001/XMLSchema" targetNamespace="http://www.ercot.com/schema/2007-06/nodal/ews" version="0.0.2"
+<xs:schema xmlns="http://www.ercot.com/schema/2007-06/nodal/ews" xmlns:xs="http://www.w3.org/2001/XMLSchema" targetNamespace="http://www.ercot.com/schema/2007-06/nodal/ews" version="0.0.5"
     elementFormDefault="qualified" attributeFormDefault="unqualified">
 
     <!--        Request Element     -->
@@ -64,10 +65,13 @@
             <xs:enumeration value="RES"/>
             <xs:enumeration value="VDI"/>
             <xs:enumeration value="AVP"/>
+            <!-- NPRR1188: No longer used and will be removed in future release.  Replaced by EBC -->
             <xs:enumeration value="REB"/>
             <xs:enumeration value="EFC"/>
             <!-- RTC+B: Addition -->
             <xs:enumeration value="AOO"/>
+            <!-- NPRR1188: Addition -->
+            <xs:enumeration value="EBC"/>
         </xs:restriction>
     </xs:simpleType>
     <xs:simpleType name="BidProcessStatus">
